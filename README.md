@@ -21,6 +21,7 @@ pull request to add it!
 
 #### [Educational](#educational-1)
 
+- [Break the AI Patch](#break-the-ai-patch)
 - [Code Hero](#code-hero)
 - [CodeCombat](#code-combat)
 - [Codin Game](#coding-game)
@@ -94,6 +95,14 @@ Control your hero to collect the most gold per level.
 - External editor support: Yes
 
 ### Educational
+
+#### [Break the AI Patch](https://aryansaini.dev/break/)
+
+Find the smallest dataset that breaks a query, then write a SQL fix and test it
+against your example and 100 generated datasets.
+
+- Language: SQL (SQLite)
+- External editor support: No
 
 #### [Code Hero](https://codeherogame.wordpress.com/)
 
